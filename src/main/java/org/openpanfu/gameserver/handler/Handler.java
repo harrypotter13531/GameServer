@@ -23,6 +23,7 @@ public class Handler {
 		Logger.info("Initializing Handlers...");
 		addPacketHandler(Packets.CMD_LOGIN, new CMD_LOGIN());
 		addPacketHandler(Packets.CMD_GET_SALT, new CMD_GET_SALT());
+		addPacketHandler(Packets.CMD_GET_PLAYER_TO_PLAYER,new CMD_PLAYER_TO_PLAYER());
 		addPacketHandler(Packets.CMD_GET_ROOM_ATTENDEES, new CMD_GET_ROOM_ATTENDEES());
 		addPacketHandler(Packets.CMD_GET_PLAYER_IDS_BY_CLOTHES, new CMD_GET_PLAYER_IDS_BY_CLOTHES());
 		addPacketHandler(Packets.CMD_PLAYER_TO_PLAYER, new CMD_PLAYER_TO_PLAYER());
