@@ -28,6 +28,8 @@ public class PlayerToPlayerCommands {
 	public static final int CMD_SEND_NO_EVIL = 25;
 	public static final int CMD_SEND_TT = 26;
 	public static final int CMD_SEND_UNTT = 27;
+	public static final int CMD_SET_PLAYER_STATUS = 113;
+	public static final int CMD_GET_PLAYER_STATUS = 113;
 	public static final int ON_CREATE_AVATAR = CMD_CREATE_AVATAR;
 	public static final int ON_UPDATE_AVATAR = CMD_UPDATE_AVATAR;
 	public static final int ON_REMOVE_AVATAR = CMD_REMOVE_AVATAR;
